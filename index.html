@@ -423,4 +423,18 @@ body.dialog-active .hero:before{}
 .schedule-detail-dialog[data-access-mode=view] details .arena-person-card{min-height:40px;padding:12px 14px}
 .schedule-detail-dialog[data-access-mode=view] details .arena-person-card strong{font-size:15px}
 }
-</style></body></html>
+</style><style data-canyon-result-colors>
+:root{--result-gold:#f5d58a;--result-gold-bg:#4c3c25;--result-gold-border:#907341;--result-silver:#ddd6ee;--result-silver-bg:#403b50;--result-silver-border:#777087}
+@media(min-width:900px){
+.schedule-detail-dialog[data-access-mode=view] .arena-person-card[data-result=champion]{background:linear-gradient(115deg,#4c3c25,#302637)!important;border-color:var(--result-gold-border)!important}
+.schedule-detail-dialog[data-access-mode=view] .arena-person-card[data-result=champion] strong{color:var(--result-gold)!important}
+.schedule-detail-dialog[data-access-mode=view] .arena-person-card[data-result=runnerup]{background:linear-gradient(115deg,#403b50,#302637)!important;border-color:var(--result-silver-border)!important}
+.schedule-detail-dialog[data-access-mode=view] .arena-person-card[data-result=runnerup] strong{color:var(--result-silver)!important}
+[data-result=champion]>span,#match>.schedule-card .schedule-winner-badge,#match>.schedule-card .arena-champion-badge,.result-tag[data-result=champion]{color:var(--result-gold)!important;background:var(--result-gold-bg)!important;border:1px solid var(--result-gold-border)!important;border-radius:5px;padding:5px 9px;text-shadow:none!important}
+[data-result=runnerup]>span,.result-tag[data-result=runnerup]{color:var(--result-silver)!important;background:var(--result-silver-bg)!important;border:1px solid var(--result-silver-border)!important}
+[data-result=top4]>span,.result-tag[data-result=top4]{color:#dfbaf6!important;background:#453052!important;border:1px solid #77508c!important}
+[data-result=top8]>span,.result-tag[data-result=top8]{color:#b5cafa!important;background:#303c56!important;border:1px solid #526c97!important}
+[data-result=top16]>span,.result-tag[data-result=top16]{color:#ade0dc!important;background:#2e4548!important;border:1px solid #507b7c!important}
+}
+</style><script data-canyon-result-colors>(function(){function tier(t){return t=t.trim(),/^(冠军|夺冠|获胜队伍)$/.test(t)?"champion":/^亚军$/.test(t)?"runnerup":/^四强$/.test(t)?"top4":/^八强$/.test(t)?"top8":/^(16强|十六强)$/.test(t)?"top16":""}function update(){document.querySelectorAll(".arena-person-card").forEach(e=>{var _a;const v=tier(((_a=e.querySelector("span"))==null?void 0:_a.textContent)||"");e.dataset.result!==v&&(e.dataset.result=v)}),document.querySelectorAll(".result-tag").forEach(e=>{const v=tier(e.textContent);e.dataset.result!==v&&(e.dataset.result=v)})}new MutationObserver(update).observe(document.body,{childList:!0,subtree:!0}),update()})();
+</script></body></html>
