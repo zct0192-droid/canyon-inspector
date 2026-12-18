@@ -334,4 +334,33 @@ body.dialog-active .hero:before{}
 #modal .detail-delete:hover{color:#d7a0b3}
 @media(max-width:700px){#modal{padding:16px}#modal .modal-content{display:block;width:min(440px,94vw);padding:14px;border-radius:13px;max-height:92vh}#modal .modal-content>img{display:block;margin:0 auto;max-height:51vh;width:auto;max-width:100%}#modal .modal-text{padding:22px 12px 8px}#modal .modal-text h3{font-size:22px}#modal .character-honors{margin:22px 0 10px}#modal .honor-item{padding:14px 0}#modal .honor-result{font-size:15px}#modal .modal-text>.close{top:8px;right:8px}#modal .detail-delete{margin-top:8px}}
 @media(prefers-color-scheme:light){#modal .modal-content{background:linear-gradient(145deg,#1b1723,#100e17)}#modal .modal-text h3{color:#f2eaf4}#modal #modal-desc{color:var(--card-accent)}#modal .honor-item .honor-event{color:#b7a9c2}}
-</style></body></html>
+</style><style data-canyon-schedule-design>@media(min-width:900px){
+#match{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}
+#match>:not(.schedule-card){grid-column:1 / -1}
+#match>.section-title{margin-bottom:6px}
+#match>.card-actions-row,#match>.search-card-panel{margin-bottom:8px}
+#match>.schedule-card,#match>.schedule-card.has-winner{position:relative;min-width:0;min-height:224px;margin:0;padding:0;overflow:hidden;border:1px solid rgba(209,188,226,.15);border-radius:12px;background:linear-gradient(130deg,#242031,#1b1928);box-shadow:none}
+#match>.schedule-card:hover{border-color:rgba(209,188,226,.34);background:linear-gradient(130deg,#2b2439,#201d2e)}
+#match>.schedule-card:before{content:attr(data-season-mark);position:absolute;right:22px;top:63px;color:rgba(211,191,230,.055);font-family:Georgia,serif;font-size:72px;font-style:italic;line-height:1;pointer-events:none}
+#match>.schedule-card:after{content:attr(data-result-status);position:absolute;bottom:23px;left:26px;color:#92859f;font-size:10px;letter-spacing:1px;pointer-events:none}
+#match>.schedule-card[data-recorded=true]:after{color:#b6a078}
+#match>.schedule-card>.schedule-summary{position:relative;display:flex;align-items:flex-start;align-content:flex-start;justify-content:flex-start;flex-wrap:wrap;gap:9px 18px;width:100%;height:100%;min-height:224px;padding:135px 26px 58px;margin:0;border:0;border-radius:12px;background:transparent;text-align:left;color:#ede3f4;cursor:pointer;box-sizing:border-box}
+#match>.schedule-card>.schedule-summary:hover{background:transparent}
+#match>.schedule-card>.schedule-summary:focus-visible{outline:2px solid #b89ccf;outline-offset:-4px}
+#match>.schedule-card>.schedule-summary>span:first-child{position:absolute;left:26px;right:38px;top:64px;display:block;flex:none;min-width:0;margin:0;color:#eee5f5;font-size:20px;font-weight:500;line-height:1.5;letter-spacing:.4px;overflow-wrap:anywhere}
+#match>.schedule-card .schedule-summary .event-type-badge{position:absolute;left:26px;top:25px;display:inline-flex;align-items:center;gap:8px;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:#b6a0cb;font-size:10px;font-weight:400;line-height:1.5;letter-spacing:2px}
+#match>.schedule-card .event-type-badge:before{content:'◆';font-size:6px;color:#b89bcf}
+#match>.schedule-card .schedule-summary .schedule-winner-badge,#match>.schedule-card .schedule-summary .arena-champion-badge,#match>.schedule-card .schedule-summary .schedule-last-badge{position:static;flex:none;max-width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;font-size:12px;font-weight:400;line-height:1.65;letter-spacing:.4px;overflow-wrap:anywhere}
+#match>.schedule-card .schedule-summary .schedule-winner-badge,#match>.schedule-card .schedule-summary .arena-champion-badge{color:#d6bc84}
+#match>.schedule-card .schedule-summary .schedule-last-badge{color:#ba8eaa}
+#match>.schedule-card .schedule-summary .schedule-winner-badge:not([hidden]):before,#match>.schedule-card .schedule-summary .arena-champion-badge:not([hidden]):before{content:'✦';margin-right:7px;font-size:10px;color:#c9a867}
+#match>.schedule-card .schedule-summary .schedule-last-badge:not([hidden]):before{content:'·';margin-right:7px;color:#94718b}
+#match>.schedule-card .schedule-summary .schedule-view-label{position:absolute;right:26px;bottom:21px;display:inline-flex;align-items:center;gap:12px;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:#c9b2dc;font-size:11px;font-weight:400;line-height:1.7;letter-spacing:.5px;white-space:nowrap}
+#match>.schedule-card .schedule-view-label:after{content:'↗';font-size:16px;color:#b79bcd}
+#match>.schedule-card>.schedule-edit-icon{position:absolute;right:20px;top:18px;bottom:auto;transform:none;display:flex;align-items:center;justify-content:center;width:30px;height:30px;margin:0;padding:0;border:1px solid transparent;border-radius:7px;background:transparent;color:#857591;cursor:pointer}
+#match>.schedule-card>.schedule-edit-icon svg{width:16px;height:16px}
+#match>.schedule-card>.schedule-edit-icon:hover{border-color:rgba(190,163,211,.22);background:rgba(190,163,211,.06);color:#d6c1e5}
+#match>.schedule-card>.schedule-edit-icon:focus-visible{outline:2px solid #b89ccf;outline-offset:2px}
+}
+</style><script data-canyon-schedule-design>(()=>{const section=document.getElementById("match");if(!section)return;function decorate(){section.querySelectorAll(".schedule-card").forEach(card=>{var _a;const summary=card.querySelector(".schedule-summary");if(!summary)return;const title=((_a=summary.firstElementChild)==null?void 0:_a.textContent)||"",season=title.match(/S\s*(\d+)/i),mark=season?"S"+season[1]:"\u8D5B\u4E8B";card.dataset.seasonMark!==mark&&(card.dataset.seasonMark=mark);const recorded=[...summary.querySelectorAll(".schedule-winner-badge,.arena-champion-badge")].some(b=>!b.hidden&&b.textContent.trim()),value=String(recorded),status=recorded?"\u8D5B\u679C\u5DF2\u8BB0\u5F55":"\u7B49\u5F85\u8D5B\u679C";card.dataset.recorded!==value&&(card.dataset.recorded=value),card.dataset.resultStatus!==status&&(card.dataset.resultStatus=status)})}let queued=!1;function schedule(){queued||(queued=!0,requestAnimationFrame(()=>{queued=!1,decorate()}))}decorate(),new MutationObserver(schedule).observe(section,{childList:!0,subtree:!0}),window.addEventListener("canyon-saved",schedule),window.addEventListener("canyon-cloud-updated",schedule)})();
+</script></body></html>
