@@ -196,7 +196,7 @@ body.dialog-active .hero:before{}
 .no-arena-fields .create-optional,.no-arena-fields .new-bracket-panel,.no-arena-fields .new-arena-results{display:none!important}.schedule-detail-dialog[data-access-mode="edit"]{padding-bottom:0}.event-editor-footer{display:none}.schedule-detail-dialog[data-access-mode="edit"] .event-editor-footer{position:sticky;bottom:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:24px;padding:16px 0;background:#242039;border-top:1px solid #b896cf35}.event-editor-footer .simple-event-save{padding:0;flex:1;flex-wrap:wrap;gap:10px}.event-editor-footer .schedule-delete{margin:0;flex-shrink:0}.event-editor-footer .simple-event-save button{white-space:nowrap}@media(max-width:500px){.schedule-detail-dialog[data-access-mode="edit"] .event-editor-footer{gap:10px;padding:12px 0}.event-editor-footer .simple-event-save button{padding:10px 16px}.event-editor-footer .simple-event-save [role=status]{flex-basis:100%}}
 .reward-form,.reward-display,.inline-reward-label,label:has([name=rewards]),.arena-scores .history-table th:nth-child(3),.arena-scores .history-table td:nth-child(3),.arena-person-card>p{display:none!important}.arena-person-card{align-items:center}.arena-scores .history-table tr{grid-template-columns:1fr auto}
 .arena-bracket-display,.bracket-edit-form,.bracket-fields,.new-bracket-panel{display:none!important}.schedule-detail-dialog[data-access-mode="view"] .arena-bracket-display,.schedule-detail-dialog[data-access-mode="edit"] .arena-bracket-display{display:none!important}</style>
-<style>dialog:not([open]){display:none}.canyon-dialog-fallback[open]{display:block;position:fixed;z-index:99999;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;max-height:86vh;max-width:94vw;overflow:auto;box-sizing:border-box}img{content-visibility:auto}</style><script defer src="./canyon-app-4bfe8dcc62e78c58.js"></script></head>
+<style>dialog:not([open]){display:none}.canyon-dialog-fallback[open]{display:block;position:fixed;z-index:99999;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;max-height:86vh;max-width:94vw;overflow:auto;box-sizing:border-box}img{content-visibility:auto}</style><script defer src="./canyon-app-b7f5fcfe5c746595.js"></script></head>
 <body>
 <nav><div class="nav-inner"><div class="nav-links"><a href="#match">对抗赛程</a><a href="#champ">角色卡片</a><a href="#points">积分统计</a></div></div></nav>
 
@@ -471,4 +471,25 @@ dialog select:not([multiple]):not([size]),dialog select:not([multiple])[size="1"
 }
 dialog select:disabled{cursor:default}
 @media(forced-colors:active){dialog select:not([multiple]){-webkit-appearance:auto!important;appearance:auto!important;background-image:none!important}}
+</style><style data-canyon-victory-wall>#match>.victory-wall{grid-column:1/-1;order:101;margin-top:16px;padding-top:23px;border-top:1px solid #a77cce30}
+.victory-wall header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.victory-wall h3{margin:0;color:#f0daaf;font-size:21px;letter-spacing:.1em}
+.victory-upload,.victory-remove{position:relative;padding:7px 12px;border:1px solid #bea0d54d;border-radius:5px;color:#e3d1f0;background:#332841;font:inherit;font-size:12px;cursor:pointer}
+.victory-upload input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
+.victory-upload:focus-within{outline:2px solid #d8b8ee}
+.victory-status{color:#cbb2dd;font-size:12px}
+.victory-status:empty{display:none}
+.victory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.victory-grid article{padding:8px;border:1px solid #a982c33b;border-radius:9px;background:#282137}
+.victory-grid article>button:first-child{display:grid;gap:8px;width:100%;padding:0;border:0;background:none;color:#eadcf6;text-align:left;cursor:zoom-in}
+.victory-grid img{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#191424;border-radius:5px}
+.victory-grid span{overflow-wrap:anywhere;padding:0 4px;font-size:13px}
+.victory-remove{margin:9px 4px 2px;padding:4px 8px}
+.victory-empty{grid-column:1/-1;margin:0;padding:21px;border:1px dashed #a982c34b;border-radius:8px;color:#bca7cc;font-size:13px}
+.victory-preview[open]{position:fixed;inset:0;margin:auto;max-width:92vw;max-height:92vh;padding:14px;border:1px solid #a982c37b;border-radius:10px;background:#21182c;color:#eee0f8}
+.victory-preview::backdrop{background:#100c19e8}
+.victory-preview figure{margin:0;text-align:center}
+.victory-preview img{display:block;max-width:84vw;max-height:78vh;margin:auto;object-fit:contain}
+.victory-preview figcaption{margin-top:9px}
+.victory-preview button{display:block;margin:0 0 8px auto;background:none;color:inherit;border:0;font-size:22px;cursor:pointer}
 </style></body></html>
