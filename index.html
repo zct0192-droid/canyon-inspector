@@ -196,7 +196,7 @@ body.dialog-active .hero:before{}
 .no-arena-fields .create-optional,.no-arena-fields .new-bracket-panel,.no-arena-fields .new-arena-results{display:none!important}.schedule-detail-dialog[data-access-mode="edit"]{padding-bottom:0}.event-editor-footer{display:none}.schedule-detail-dialog[data-access-mode="edit"] .event-editor-footer{position:sticky;bottom:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:24px;padding:16px 0;background:#242039;border-top:1px solid #b896cf35}.event-editor-footer .simple-event-save{padding:0;flex:1;flex-wrap:wrap;gap:10px}.event-editor-footer .schedule-delete{margin:0;flex-shrink:0}.event-editor-footer .simple-event-save button{white-space:nowrap}@media(max-width:500px){.schedule-detail-dialog[data-access-mode="edit"] .event-editor-footer{gap:10px;padding:12px 0}.event-editor-footer .simple-event-save button{padding:10px 16px}.event-editor-footer .simple-event-save [role=status]{flex-basis:100%}}
 .reward-form,.reward-display,.inline-reward-label,label:has([name=rewards]),.arena-scores .history-table th:nth-child(3),.arena-scores .history-table td:nth-child(3),.arena-person-card>p{display:none!important}.arena-person-card{align-items:center}.arena-scores .history-table tr{grid-template-columns:1fr auto}
 .arena-bracket-display,.bracket-edit-form,.bracket-fields,.new-bracket-panel{display:none!important}.schedule-detail-dialog[data-access-mode="view"] .arena-bracket-display,.schedule-detail-dialog[data-access-mode="edit"] .arena-bracket-display{display:none!important}</style>
-<style>dialog:not([open]){display:none}.canyon-dialog-fallback[open]{display:block;position:fixed;z-index:99999;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;max-height:86vh;max-width:94vw;overflow:auto;box-sizing:border-box}img{content-visibility:auto}</style><script defer src="./canyon-app-d2424f7478b097c8.js"></script></head>
+<style>dialog:not([open]){display:none}.canyon-dialog-fallback[open]{display:block;position:fixed;z-index:99999;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;max-height:86vh;max-width:94vw;overflow:auto;box-sizing:border-box}img{content-visibility:auto}</style><script defer src="./canyon-app-7bd080a697fb5a3c.js"></script></head>
 <body>
 <nav><div class="nav-inner"><div class="nav-links"><a href="#match">对抗赛程</a><a href="#champ">角色卡片</a><a href="#points">积分统计</a></div></div></nav>
 
@@ -517,4 +517,20 @@ dialog select:disabled{cursor:default}
 .victory-options summary{display:grid;place-items:center;margin-left:auto;width:31px;height:31px;border:1px solid #d2b6e777;border-radius:6px;background:#21182ee8;color:#f0e1fb;list-style:none;cursor:pointer}
 .victory-options summary::-webkit-details-marker{display:none}
 .victory-options .victory-remove{position:absolute;top:36px;right:0;margin:0;width:max-content;border:1px solid #c998b274;padding:7px 11px;background:#352337;color:#f8c6d5;font-size:12px}
+
+.victory-wall.victory-preview[open]{background:radial-gradient(ellipse at 50% 0%,#473451,#211728 65%);padding:24px}
+.victory-wall .victory-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:24px;align-items:stretch;padding:8px 0}
+.victory-wall .victory-grid article{display:flex;flex-direction:column;justify-content:center;padding:18px 14px 20px;background:radial-gradient(ellipse at 50% 25%,#50354c,#21182b 72%);border-color:#cfa76840;border-radius:10px}
+.victory-grid article>button:first-child{justify-items:center;align-content:center;height:100%;gap:0}
+.victory-trophy-crest{position:relative;z-index:1;display:grid;place-items:center;width:27px;height:27px;margin-bottom:-7px;padding:0!important;border:1px solid #eac584;border-radius:50%;background:#372336;color:#ffe1a8;box-shadow:0 2px 7px #1d1324}
+.victory-trophy-frame{box-sizing:border-box;display:grid;place-items:center;width:100%;padding:6px;border:1px solid #e1b870;border-radius:8px;background:linear-gradient(135deg,#b68948,#f1d398 24%,#715139 49%,#c39a5d 78%,#775336);box-shadow:0 8px 18px #140c1eaa}
+.victory-grid .victory-trophy-frame img{width:100%;height:clamp(150px,20vw,235px);padding:0;object-fit:contain;border:1px solid #775736;border-radius:4px;background:#211726}
+.victory-grid .victory-caption{width:77%;box-sizing:border-box;margin-top:0;padding:9px 10px;text-align:center;border:1px solid #af844b;border-top:0;border-radius:0 0 8px 8px;background:linear-gradient(#593b35,#34222f);color:#ffe1aa}
+.victory-options{top:13px;right:12px}
+.victory-grid article>button:first-child{position:relative;padding:0 12px 12px;box-sizing:border-box}
+.victory-grid article>button:first-child::after{content:"";position:absolute;bottom:0;width:62%;height:8px;border:1px solid #b68e54;border-radius:5px 5px 2px 2px;background:linear-gradient(#c89d60,#644638)}
+.victory-trophy-frame{position:relative}
+.victory-trophy-frame::before,.victory-trophy-frame::after{content:"";position:absolute;top:20%;width:11px;height:32%;border:2px solid #cda567;pointer-events:none}
+.victory-trophy-frame::before{right:100%;border-right:0;border-radius:7px 0 0 12px}
+.victory-trophy-frame::after{left:100%;border-left:0;border-radius:0 7px 12px 0}
 </style></body></html>
